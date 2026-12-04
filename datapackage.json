@@ -1,0 +1,112 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-municipal-permit-portals-benchmark",
+  "title": "US Municipal Building Permit Portals: Vendor Lock-In & Schema Coverage Across 200 Cities",
+  "homepage": "https://munimcp.com",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "us-municipal-permit-portals-benchmark",
+      "path": "data/us-municipal-permit-portals-benchmark.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "jurisdiction_id",
+            "type": "string",
+            "description": "Canonical city/county identifier slug."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "Municipality or county display name."
+          },
+          {
+            "name": "state_code",
+            "type": "string",
+            "description": "Two-letter US state or DC postal code."
+          },
+          {
+            "name": "state_name",
+            "type": "string",
+            "description": "Full US state or District of Columbia name."
+          },
+          {
+            "name": "est_population",
+            "type": "integer",
+            "description": "Reference US Census metro/city population estimate."
+          },
+          {
+            "name": "portal_platform",
+            "type": "string",
+            "description": "Civic software vendor key (energov, arcgis, socrata, accela, ckan, ods, carto)."
+          },
+          {
+            "name": "upstream_protocol",
+            "type": "string",
+            "description": "Human-readable upstream civic portal API protocol."
+          },
+          {
+            "name": "portal_host",
+            "type": "string",
+            "description": "Official municipal portal domain hostname."
+          },
+          {
+            "name": "supports_parcel_id",
+            "type": "boolean",
+            "description": "True when city feed exposes tax assessor parcel/APN identifier."
+          },
+          {
+            "name": "supports_valuation",
+            "type": "boolean",
+            "description": "True when city feed exposes project estimated dollar valuation."
+          },
+          {
+            "name": "supports_contractor",
+            "type": "boolean",
+            "description": "True when city feed exposes commercial contractor business name."
+          },
+          {
+            "name": "supports_coordinates",
+            "type": "boolean",
+            "description": "True when city feed exposes WGS84 latitude/longitude centroids."
+          },
+          {
+            "name": "supports_cycle_days",
+            "type": "boolean",
+            "description": "True when both applied_date and issued_date enable cycle-time calculation."
+          },
+          {
+            "name": "has_council_legistar_feed",
+            "type": "boolean",
+            "description": "True when Granicus Legistar zoning/council agendas are linked."
+          },
+          {
+            "name": "schema_completeness_score",
+            "type": "integer",
+            "description": "Count of supported analytical fields out of 5 (0 to 5)."
+          },
+          {
+            "name": "munimcp_city_url",
+            "type": "string",
+            "description": "Canonical MuniMCP live API and search page URL for this city."
+          },
+          {
+            "name": "munimcp_state_url",
+            "type": "string",
+            "description": "Canonical MuniMCP state directory URL."
+          }
+        ]
+      }
+    }
+  ],
+  "id": "https://doi.org/10.5281/zenodo.24826467"
+}
